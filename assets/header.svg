@@ -56,7 +56,7 @@
 
     <!-- Right Neofetch Spec -->
     <text x="274" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700">
-      <tspan fill="#FB7185">obito</tspan><tspan fill="#6B7280">@</tspan><tspan fill="#F9FAFB">abyss</tspan>
+      <tspan fill="#FB7185">Obito</tspan><tspan fill="#6B7280"></tspan><tspan fill="#F9FAFB">Abyss</tspan>
     </text>
     <text x="836" y="73" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#6B7280">android · open-source</text>
     <rect x="274" y="85" width="562" height="1.2" fill="url(#accentLine)"/>

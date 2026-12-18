@@ -1,0 +1,141 @@
+name: Update Profile Projects
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-projects.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch repositories and build Bento grid
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const owner = context.repo.owner;
+
+            const repos = await github.paginate(github.rest.repos.listForUser, {
+              username: owner,
+              type: "owner",
+              per_page: 100,
+              sort: "updated",
+            });
+
+            const escapeHtml = (s) =>
+              (s || "No description provided.")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/\r?\n/g, " ")
+                .trim();
+
+            const shieldLabel = (s) =>
+              encodeURIComponent(s.replace(/-/g, "--").replace(/_/g, "__").replace(/ /g, "_"));
+
+            const publicRepos = repos.filter(
+              (r) => !r.private && !r.archived && r.name.toLowerCase() !== owner.toLowerCase()
+            );
+
+            const sortRepos = (list) =>
+              list.sort(
+                (a, b) =>
+                  b.stargazers_count - a.stargazers_count ||
+                  new Date(b.pushed_at) - new Date(a.pushed_at)
+              );
+
+            const originals = sortRepos(publicRepos.filter((r) => !r.fork));
+            const forks = sortRepos(publicRepos.filter((r) => r.fork));
+
+            const buildCard = (r, attrs) => {
+              const langBadge = r.language
+                ? `<img src="https://img.shields.io/badge/${shieldLabel(r.language)}-161B22?style=flat" alt="${escapeHtml(r.language)}" /> `
+                : "";
+              const starsBadge = `<img src="https://img.shields.io/github/stars/${owner}/${r.name}?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" />`;
+              const updatedBadge = `<img src="https://img.shields.io/github/last-commit/${owner}/${r.name}?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />`;
+              return [
+                `    <td ${attrs} valign="top">`,
+                `      <a href="${r.html_url}"><b>${escapeHtml(r.name)}</b></a><br />`,
+                `      <sub>${escapeHtml(r.description)}</sub><br /><br />`,
+                `      ${langBadge}${starsBadge} ${updatedBadge}`,
+                `    </td>`,
+              ].join("\n");
+            };
+
+            const buildGrid = (list) => {
+              if (list.length === 0) return "";
+              const rows = [];
+              let i = 0;
+
+              if (list.length % 2 === 1) {
+                rows.push(`  <tr>\n${buildCard(list[0], 'colspan="2"')}\n  </tr>`);
+                i = 1;
+              }
+
+              for (; i < list.length; i += 2) {
+                rows.push(
+                  `  <tr>\n${buildCard(list[i], 'width="50%"')}\n${buildCard(list[i + 1], 'width="50%"')}\n  </tr>`
+                );
+              }
+
+              return `<table>\n${rows.join("\n")}\n</table>`;
+            };
+
+            const sections = [buildGrid(originals)];
+
+            if (forks.length > 0) {
+              sections.push(
+                "",
+                "<details>",
+                `<summary><b>Forked Repositories (${forks.length})</b></summary>`,
+                "",
+                buildGrid(forks),
+                "",
+                "</details>"
+              );
+            }
+
+            const readmePath = "README.md";
+            const readme = fs.readFileSync(readmePath, "utf8");
+            const startTag = "<!-- PROJECTS:START -->";
+            const endTag = "<!-- PROJECTS:END -->";
+            const startIdx = readme.indexOf(startTag);
+            const endIdx = readme.indexOf(endTag);
+
+            if (startIdx === -1 || endIdx === -1) {
+              core.setFailed("Missing PROJECTS markers in README.md");
+              return;
+            }
+
+            const updated =
+              readme.slice(0, startIdx + startTag.length) +
+              "\n" +
+              sections.join("\n") +
+              "\n" +
+              readme.slice(endIdx);
+
+            if (updated !== readme) {
+              fs.writeFileSync(readmePath, updated, "utf8");
+            }
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: sync public repositories in README"
+            git push
+          fi

@@ -10,7 +10,78 @@ object ObitoAbyss {
 
 Projects
 
-<!-- PROJECTS:START --> <table> <tr> <td colspan="2" valign="top"> <a href="https://github.com/ObitoAbyss/Re-Anime-X"><b>Re-Anime-X</b></a><br /> <sub>Unofficial Android companion app for Re:ANIME with offline MKV downloads &amp; export, built-in player, true PiP with subtitles, Aniyomi extension support, FastStream, and Discord Rich Presence.</sub><br /><br /> <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat&amp;logo=kotlin&amp;logoColor=A3E635" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/Re-Anime-X?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/v/release/ObitoAbyss/Re-Anime-X?style=flat&amp;color=A3E635&amp;labelColor=161B22" alt="Release" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/Re-Anime-X?style=flat&amp;label=Updated&amp;color=84CC16&amp;labelColor=161B22" alt="Updated" /> </td> </tr> <tr> <td width="50%" valign="top"> <a href="https://github.com/ObitoAbyss/Bandit"><b>Bandit</b></a><br /> <sub>Force 5G Only (NR Only) or switch between 5G, 4G LTE, and normal network bands in one tap from Android Quick Settings — powered by Shizuku, no root needed.</sub><br /><br /> <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat&amp;logo=kotlin&amp;logoColor=A3E635" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/Bandit?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/v/release/ObitoAbyss/Bandit?style=flat&amp;color=A3E635&amp;labelColor=161B22" alt="Release" /> </td> <td width="50%" valign="top"> <a href="https://github.com/ObitoAbyss/Re-Anime-X-Nightly"><b>Re-Anime-X-Nightly</b></a><br /> <sub>Automated early-access preview builds of Re:anime X built automatically from the Beta branch.</sub><br /><br /> <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat&amp;logo=kotlin&amp;logoColor=A3E635" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/Re-Anime-X-Nightly?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/v/release/ObitoAbyss/Re-Anime-X-Nightly?include_prereleases&amp;style=flat&amp;color=A3E635&amp;labelColor=161B22" alt="Release" /> </td> </tr> </table> <!-- PROJECTS:END -->
+<!-- PROJECTS:START -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/Re-Anime-X"><b>Re-Anime-X</b></a><br />
+      <sub>Unofficial Android companion app for Re:ANIME with offline MKV downloads &amp; export, built-in player, true PiP with subtitles, Aniyomi extension support, FastStream, and Discord Rich Presence.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/Re-Anime-X?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/Re-Anime-X?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/Bandit"><b>Bandit</b></a><br />
+      <sub>Force 5G Only (NR Only) or switch between 5G, 4G LTE, and normal network bands in one tap from Android Quick Settings — powered by Shizuku, no root or *#*#4636#*#* dialer codes needed.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/Bandit?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/Bandit?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/Re-Anime-X-Nightly"><b>Re-Anime-X-Nightly</b></a><br />
+      <sub>No description provided.</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/ObitoAbyss/Re-Anime-X-Nightly?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/Re-Anime-X-Nightly?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/inkumi-nightly"><b>inkumi-nightly</b></a><br />
+      <sub>Automated nightly builds for Inkumi</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/ObitoAbyss/inkumi-nightly?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/inkumi-nightly?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Forked Repositories (6)</b></summary>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/Inkumi"><b>Inkumi</b></a><br />
+      <sub>Free and open source manga reader for Android</sub><br /><br />
+      <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/Inkumi?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/Inkumi?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/AnyPS5"><b>AnyPS5</b></a><br />
+      <sub>Tool for automatic PS5 executables porting to Linux and Windows</sub><br /><br />
+      <img src="https://img.shields.io/badge/C%2B%2B-161B22?style=flat" alt="C++" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/AnyPS5?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/AnyPS5?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/mihon-abyss"><b>mihon-abyss</b></a><br />
+      <sub>Free and open source manga reader for Android</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/ObitoAbyss/mihon-abyss?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/mihon-abyss?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/BitChord-X"><b>BitChord-X</b></a><br />
+      <sub>BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/ObitoAbyss/BitChord-X?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/BitChord-X?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/OpenAmika-X"><b>OpenAmika-X</b></a><br />
+      <sub>OpenAmika: MekaHime's AI companion Amika, open source. Live2D avatar, real-time voice, long-term memory, OpenRouter or Ollama brain.</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/ObitoAbyss/OpenAmika-X?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/OpenAmika-X?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ObitoAbyss/DropSauce-X"><b>DropSauce-X</b></a><br />
+      <sub>A light, beautiful comic and novel reading app designed with Jetpack Compose and M3 Expressive that works with a wide range of extensions</sub><br /><br />
+      <img src="https://img.shields.io/github/stars/ObitoAbyss/DropSauce-X?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/DropSauce-X?style=flat&amp;label=Updated&amp;color=A3E635&amp;labelColor=161B22" alt="Updated" />
+    </td>
+  </tr>
+</table>
+
+</details>
+<!-- PROJECTS:END -->
 
 Toolkit
 

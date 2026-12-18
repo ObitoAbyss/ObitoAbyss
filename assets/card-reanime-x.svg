@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="138" viewBox="0 0 860 138" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="860" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111117"/>
+      <stop offset="100%" stop-color="#0E0F14"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="18" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="50%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="137" rx="13" fill="url(#cbg)" stroke="#251C21" stroke-width="1"/>
+  <rect x="1" y="18" width="3" height="102" rx="1.5" fill="url(#bar)"/>
+
+  <!-- Title + Category -->
+  <text x="28" y="37" fill="#F9FAFB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.2">Re:anime X</text>
+  <g transform="translate(156, 21)">
+    <rect width="120" height="20" rx="6" fill="#1D1218" stroke="#3F1D29" stroke-width="1"/>
+    <text x="60.0" y="13.5" text-anchor="middle" fill="#FDA4AF" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">Android · Media</text>
+  </g>
+
+  <!-- Subtle Top-Right External Arrow -->
+  <path d="M826 26 H836 V36 M836 26 L825 37" stroke="#6B7280" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Description -->
+  <text x="28" y="62" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Unofficial Android companion app for Re:ANIME with offline MKV downloads &amp; export, built-in player,</text>
+  <text x="28" y="80" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">true PiP with styled subtitles, Aniyomi extension support, FastStream, and Discord Rich Presence.</text>
+
+  <!-- Metadata Pills -->
+  <g transform="translate(28, 98)"><rect width="73" height="22" rx="6" fill="#171720" stroke="#2B2635" stroke-width="1"/><circle cx="11" cy="11" r="3.5" fill="#E11D48"/><text x="21" y="14.5" fill="#D1D5DB" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">Kotlin</text></g>
+  <g transform="translate(109, 98)"><rect width="61" height="22" rx="6" fill="#2A1019" stroke="#5B1B2E" stroke-width="1"/><text x="30.7" y="14.5" text-anchor="middle" fill="#FDA4AF" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">v1.1.0</text></g>
+  <g transform="translate(178, 98)"><rect width="68" height="22" rx="6" fill="#16161C" stroke="#27242C" stroke-width="1"/><text x="34.2" y="14.5" text-anchor="middle" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">GPL-3.0</text></g>
+  <g transform="translate(254, 98)"><rect width="137" height="22" rx="6" fill="#16161C" stroke="#27242C" stroke-width="1"/><text x="68.7" y="14.5" text-anchor="middle" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500">Offline MKV · PiP</text></g>
+</svg>

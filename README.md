@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center"> <img src="https://capsule-render.vercel.app/api?section=header&amp;type=soft&amp;color=0:0d1117,70:111b13,100:84cc16&amp;height=175&amp;text=ObitoAbyss&amp;fontSize=54&amp;fontColor=e6edf3&amp;fontAlignY=44&amp;desc=Android%20Apps%20%E2%80%A2%20Media%20Engines%20%E2%80%A2%20System%20Utilities&amp;descSize=16&amp;descAlignY=72&amp;descColor=a3e635&amp;animation=fadeIn" width="100%" alt="ObitoAbyss" /> </p>
 
-<!--
-**ObitoAbyss/ObitoAbyss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"> <img src="https://img.shields.io/github/followers/ObitoAbyss?style=flat&amp;label=Followers&amp;color=84CC16&amp;labelColor=161B22" alt="Followers" /> <img src="https://img.shields.io/github/stars/ObitoAbyss?affiliations=OWNER&amp;style=flat&amp;label=Total_Stars&amp;color=A3E635&amp;labelColor=161B22" alt="Total Stars" /> <img src="https://img.shields.io/badge/Platform-Android-84CC16?style=flat&amp;labelColor=161B22&amp;logo=android&amp;logoColor=0D1117" alt="Android" /> <img src="https://img.shields.io/badge/License-GPL--3.0-A3E635?style=flat&amp;labelColor=161B22" alt="GPL-3.0" /> </p>
 
-Here are some ideas to get you started:
+object ObitoAbyss {
+    val craft = listOf("Native Android Apps", "Offline Media Engines", "Shizuku Utilities")
+    val stack = listOf("Kotlin", "Jetpack Compose", "WebView / HLS / MKV", "GitHub Actions")
+    val ethos = "Zero bloat. Clean dark UI. Shipped open-source."
+}
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+
+<!-- PROJECTS:START --> <table> <tr> <td colspan="2" valign="top"> <a href="https://github.com/ObitoAbyss/Re-Anime-X"><b>Re-Anime-X</b></a><br /> <sub>Unofficial Android companion app for Re:ANIME with offline MKV downloads &amp; export, built-in player, true PiP with subtitles, Aniyomi extension support, FastStream, and Discord Rich Presence.</sub><br /><br /> <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat&amp;logo=kotlin&amp;logoColor=A3E635" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/Re-Anime-X?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/v/release/ObitoAbyss/Re-Anime-X?style=flat&amp;color=A3E635&amp;labelColor=161B22" alt="Release" /> <img src="https://img.shields.io/github/last-commit/ObitoAbyss/Re-Anime-X?style=flat&amp;label=Updated&amp;color=84CC16&amp;labelColor=161B22" alt="Updated" /> </td> </tr> <tr> <td width="50%" valign="top"> <a href="https://github.com/ObitoAbyss/Bandit"><b>Bandit</b></a><br /> <sub>Force 5G Only (NR Only) or switch between 5G, 4G LTE, and normal network bands in one tap from Android Quick Settings — powered by Shizuku, no root needed.</sub><br /><br /> <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat&amp;logo=kotlin&amp;logoColor=A3E635" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/Bandit?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/v/release/ObitoAbyss/Bandit?style=flat&amp;color=A3E635&amp;labelColor=161B22" alt="Release" /> </td> <td width="50%" valign="top"> <a href="https://github.com/ObitoAbyss/Re-Anime-X-Nightly"><b>Re-Anime-X-Nightly</b></a><br /> <sub>Automated early-access preview builds of Re:anime X built automatically from the Beta branch.</sub><br /><br /> <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat&amp;logo=kotlin&amp;logoColor=A3E635" alt="Kotlin" /> <img src="https://img.shields.io/github/stars/ObitoAbyss/Re-Anime-X-Nightly?style=flat&amp;color=84CC16&amp;labelColor=161B22" alt="Stars" /> <img src="https://img.shields.io/github/v/release/ObitoAbyss/Re-Anime-X-Nightly?include_prereleases&amp;style=flat&amp;color=A3E635&amp;labelColor=161B22" alt="Release" /> </td> </tr> </table> <!-- PROJECTS:END -->
+
+Toolkit
+
+<p align="center"> <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat&amp;logo=kotlin&amp;logoColor=A3E635" alt="Kotlin" /> <img src="https://img.shields.io/badge/Jetpack_Compose-161B22?style=flat&amp;logo=jetpackcompose&amp;logoColor=84CC16" alt="Jetpack Compose" /> <img src="https://img.shields.io/badge/Android-161B22?style=flat&amp;logo=android&amp;logoColor=84CC16" alt="Android" /> <img src="https://img.shields.io/badge/Gradle-161B22?style=flat&amp;logo=gradle&amp;logoColor=A3E635" alt="Gradle" /> <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat&amp;logo=javascript&amp;logoColor=A3E635" alt="JavaScript" /> <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat&amp;logo=githubactions&amp;logoColor=84CC16" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Git-161B22?style=flat&amp;logo=git&amp;logoColor=A3E635" alt="Git" /> </p>
+
+<p align="center"> <img src="https://capsule-render.vercel.app/api?section=footer&amp;type=soft&amp;color=0:0d1117,70:111b13,100:84cc16&amp;height=40" width="100%" alt="Footer" /> </p>

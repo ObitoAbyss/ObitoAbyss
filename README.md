@@ -1,29 +1,23 @@
-# ObitoAbyss
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="ObitoAbyss" />
+</p>
 
-Android apps & utilities — mostly Kotlin and Jetpack Compose.
+<br />
 
----
+<p align="center">
+  <a href="https://github.com/ObitoAbyss/Re-Anime-X"><img src="assets/card-reanime-x.svg" width="100%" alt="Re:anime X" /></a>
+</p>
 
-### Projects
+<p align="center">
+  <a href="https://github.com/ObitoAbyss/Inkumi"><img src="assets/card-inkumi.svg" width="100%" alt="Inkumi" /></a>
+</p>
 
-#### [Re:anime X](https://github.com/ObitoAbyss/Re-Anime-X)
+<p align="center">
+  <a href="https://github.com/ObitoAbyss/Bandit"><img src="assets/card-bandit.svg" width="100%" alt="Bandit" /></a>
+</p>
 
-Unofficial Android companion app for Re:ANIME with offline MKV downloads & export, built-in player, true PiP with subtitles, Aniyomi extension support, FastStream, and Discord Rich Presence.
+<br />
 
- 
-
-#### [Inkumi](https://github.com/ObitoAbyss/Inkumi)
-
-Free and open-source manga reader for Android.
-
-[Updated](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FObitoAbyss%2FInkumi%2Fcommits) [Stars](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FObitoAbyss%2FInkumi%2Fstargazers)
-
-#### [Bandit](https://github.com/ObitoAbyss/Bandit)
-
-Force 5G Only or switch between 5G, 4G LTE, and normal network bands in one tap from Android Quick Settings via Shizuku — no root or dialer codes needed.
-
-[Release](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FObitoAbyss%2FBandit%2Freleases%2Flatest) [Stars](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FObitoAbyss%2FBandit%2Fstargazers)
-
----
-
-<sub>Kotlin · Jetpack Compose · Android · Shizuku</sub>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ObitoAbyss/ObitoAbyss/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</p>

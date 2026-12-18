@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-profile-readme
+  cancel-in-progress: false
+
 jobs:
   update-readme:
     runs-on: ubuntu-latest
@@ -137,5 +141,6 @@ jobs:
           if ! git diff --quiet README.md; then
             git add README.md
             git commit -m "chore: sync public repositories in README"
+            git pull --rebase origin main
             git push
           fi
